@@ -6,4 +6,4 @@
 
 我们的官方邮箱：Adalia@keyisq.com
 
-我们的Telegram地址：https://t.me/uiacg
+我们的Telegram地址：https://t.me/+I3BP04IY4mJiNWJl
