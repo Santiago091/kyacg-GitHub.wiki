@@ -1,5 +1,5 @@
 # ‼️‼️ 这里是最新的地址 ‼️‼️
-# ‼️‼️ 主网站：[keyisq.top](keyisq.top) ‼️‼️
+# ‼️‼️ 主网站：[keyisq.cc](keyisq.cc) ‼️‼️
 # ‼️‼️ 导航页：[dh.keyisq.com](dh.keyisq.com) ‼️‼️
 # ‼️‼️ 防丢失页面：[keyisq.com](keyisq.com) ‼️‼️
 注：请复制到浏览器内打开网站，如果大陆地区无法打开，请使用其他浏览器比如Edge、Alook、Chrome等手机浏览器
